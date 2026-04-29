@@ -1,0 +1,66 @@
+{
+  "preferredImageModelOrder": [
+    "nanobanana_2",
+    "nanobanana_pro",
+    "Doubao-seedream-5-0"
+  ],
+  "models": {
+    "Doubao-seedream-5-0": {
+      "templateId": "TF_NwwfrFD6irNFw",
+      "name": "Seedream 5.0",
+      "vendor": "ByteDance",
+      "aliases": ["即梦 5.0", "即梦5.0", "Seedream 5.0", "Seedream5.0"],
+      "features": ["text2image", "image2image"],
+      "description": "字节跳动出品，支持文生图和图生图"
+    },
+    "Doubao-seedream-4-5": {
+      "templateId": "TF_NwwfrFD6irNFw",
+      "name": "Seedream 4.5",
+      "vendor": "ByteDance",
+      "aliases": ["即梦", "即梦 4.5", "即梦4.5", "Seedream", "Seedream 4.5", "Seedream4.5", "字节"],
+      "features": ["text2image", "image2image"],
+      "description": "字节跳动出品，支持文生图和图生图"
+    },
+    "nanobanana_pro": {
+      "templateId": "TF_3WDgNafVtHKb5",
+      "name": "Nano Banana Pro",
+      "vendor": "Google",
+      "aliases": ["Nano Banana Pro", "nanobananapro"],
+      "features": ["text2image", "image2image"],
+      "description": "Google Gemini 团队出品，支持文生图和图生图"
+    },
+    "nanobanana_2": {
+      "templateId": "TF_3WDgNafVtHKb5",
+      "name": "Nano Banana 2",
+      "vendor": "Google",
+      "aliases": ["Nano Banana 2", "Banana", "Google", "Gemini", "nanobanana", "nanobanana2"],
+      "features": ["text2image", "image2image"],
+      "default": true,
+      "description": "Google Gemini 团队出品，支持文生图和图生图（默认模型）"
+    },
+    "Qwen-Image-2512-Lightning": {
+      "templateId": "TF_40PIxT89FKhw9",
+      "name": "Qwen Image",
+      "vendor": "Alibaba",
+      "aliases": ["Qwen Image", "Qwen", "通义千问", "qwenimage"],
+      "features": ["text2image", "image2image"],
+      "description": "阿里云出品，支持文生图和图生图"
+    },
+    "gpt-image-2": {
+      "templateId": "TF_W9nUajVPQzWkS",
+      "name": "GPT Image 2",
+      "vendor": "OpenAI",
+      "aliases": ["GPT Image 2", "GPT Image", "GPT"],
+      "features": ["text2image", "image2image"],
+      "description": "OpenAI 出品，支持文生图和图片编辑"
+    },
+    "Z-Image-Turbo": {
+      "templateId": "TF_40PIxT89FKhw9",
+      "name": "Z-Image-Turbo",
+      "vendor": "Alibaba",
+      "aliases": ["Z-Image-Turbo", "Z-Image", "ZImage", "zimageturbo", "zimage"],
+      "features": ["text2image"],
+      "description": "阿里云出品，仅支持文生图，不支持图片参考"
+    }
+  }
+}
